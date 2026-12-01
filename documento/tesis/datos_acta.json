@@ -1,0 +1,16 @@
+{
+  "fecha_radicacion": null,
+  "facultad": "socioeconomicas",
+  "codigo_programa": null,
+  "nombre_programa": null,
+  "titulo": "Transmisión de la tasa de política monetaria del Banco de la República a las tasas de interés del sistema financiero colombiano: réplica y extensión con nuevas variables, modalidades y plazos",
+  "objeto": "Estimar el efecto traspaso (pass-through), de corto y largo plazo, y la velocidad de ajuste de las tasas de interés activas y pasivas del sistema financiero colombiano ante cambios en la tasa de referencia del Banco de la República. Se replica el modelo de corrección de errores de Sánchez Dávila, Muñoz Henríquez y Gálvez Gamboa (2023) con datos actualizados y se extiende con variables macroeconómicas y financieras adicionales, más modalidades y plazos de tasas y una revisión de literatura ampliada.",
+  "tipo_producto": null,
+  "clase_obra": "individual",
+  "autores": [{"nombre": "", "nivel": null, "codigo": null, "documento": null}],
+  "colaboracion_externa": false,
+  "observaciones": "Antecedente principal: Sánchez Dávila, Muñoz Henríquez y Gálvez Gamboa (2023), Lecturas de Economía 100, 135-168, citado como referencia y no adaptado como obra derivada. Se usarán datos públicos del Banco de la República y la Superintendencia Financiera.",
+  "fecha_firma": null,
+  "director_trabajo": null,
+  "director_programa": null
+}
