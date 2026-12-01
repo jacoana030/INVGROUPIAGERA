@@ -63,7 +63,12 @@ def page1(c, d):
         y = 863 + 17.5 * i
         put(c, 30, y, a.get("nombre", ""))
         if a.get("nivel"): put(c, 496.5, y, a["nivel"], center=True)
-        cells(c, a.get("codigo"), 539, 28.43, y, 7)
+        cod = a.get("codigo") or ""
+        if len(cod) > 7:   # códigos nuevos (10 dígitos) no caben en las 7 casillas: se unen las casillas de la fila
+            c.setFillColorRGB(1, 1, 1); c.rect(px(541), H - px(y + 4), px(195), px(15), stroke=0, fill=1)
+            c.setFillColorRGB(0, 0, 0); put(c, 638.5, y, cod, center=True)
+        else:
+            cells(c, cod, 539, 28.43, y, 7)
     ext = d.get("colaboracion_externa")
     if ext is True: mark(c, 239.5, 982)
     elif ext is False: mark(c, 410.5, 982)
